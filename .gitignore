@@ -1,0 +1,17 @@
+# Node
+node_modules/
+server/.env
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Entorno / IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
