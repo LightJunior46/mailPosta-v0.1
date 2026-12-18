@@ -1,0 +1,46 @@
+{
+    "version": "0.1 Cádiz",
+    "endpoints": {
+        "auth": {
+            "login": "POST /api/auth/login",
+            "register": "POST /api/auth/register"
+        },
+        "users": {
+            "me": "GET /api/users/me",
+            "updateMe": "PATCH /api/users/me",
+            "changePassword": "PATCH /api/users/me/password",
+            "search": "GET /api/users/search?q=...",
+            "profile": "GET /api/users/:id"
+        },
+        "reports": {
+            "create": "POST /api/reports",
+            "myReports": "GET /api/reports/me"
+        },
+        "admin": {
+            "pendingUsers": "GET /api/admin/users/pending",
+            "approveUser": "POST /api/admin/users/:id/approve",
+            "rejectPending": "DELETE /api/admin/pending/:id",
+            "listUsers": "GET /api/admin/users",
+            "blockUser": "POST /api/admin/users/:id/block",
+            "deleteUser": "DELETE /api/admin/users/:id"
+        },
+        "moderator": {
+            "listUsers": "GET /api/moderator/users",
+            "blockUser": "POST /api/moderator/users/:id/block",
+            "listReports": "GET /api/moderator/reports"
+        },
+        "mail": {
+            "send": "POST /api/mail/send",
+            "inbox": "GET /api/mail/inbox",
+            "sent": "GET /api/mail/sent",
+            "detail": "GET /api/mail/:id",
+            "update": "PATCH /api/mail/:id",
+            "delete": "DELETE /api/mail/:id"
+        },
+        "items": {
+            "upload": "POST /api/items/upload",
+            "download": "GET /api/items/:id/download",
+            "delete": "DELETE /api/items/:id"
+        }
+    }
+}
