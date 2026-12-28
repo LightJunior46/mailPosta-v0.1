@@ -30,12 +30,26 @@ app.get('/api', (req, res) => {
 });
 
 // = Rutas de endpoints
+
+// Logins y Registers
 app.use('/api/auth', authRoutes);
+
+// Funciones de usuario basicas
 app.use('/api/users', userRoutes);
+
+// Reportes de usuarios
 app.use('/api/reports', reportsRoutes);
+
+// Funciones de administrador
 app.use('/api/admin', adminRoutes);
+
+// Funciones de moderador
 app.use('/api/moderator', moderatorRoutes);
+
+// Funciones para los correos
 app.use('/api/mail', mailRoutes);
+
+// Subida y lectura de archivos
 app.use('/api/items', itemsRoutes);
 
 app.use((req, res) => {
